@@ -3,3 +3,5 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?insecure=1&security=tls&sni=docs.microsoft.com&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%BCTW_17%7C164KB%2Fs
 socks://S1VzNHhSWGQ6NDgwdzBZeTQ@221.133.22.51:62000#%F0%9F%87%BB%F0%9F%87%B3VN_2%7C145KB%2Fs
 socks://dXNlckxSZ0s6S3NQQXhaR24@94.194.166.52:42000#%F0%9F%87%B2%F0%9F%87%BDMX_2%7C255KB%2Fs
+anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443?insecure=1&security=tls&sni=px.ads.linkedin.com&fp=chrome&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%BCTW_3%7C154KB%2Fs
+socks://cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA@103.14.164.126:42000#%F0%9F%87%B9%F0%9F%87%ADTH_2%7C131KB%2Fs
